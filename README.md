@@ -131,9 +131,9 @@ npm run preview
 
 ## 👤 Author
 
-**[Your Name]**  
-📧 your.email@example.com  
-🔗 [LinkedIn](https://linkedin.com/in/yourprofile) | [GitHub](https://github.com/yourusername)
+**[Pranathi Balireddygari]**  
+📧 pranathibalireddy@gmail.com  
+🔗 [LinkedIn](https://linkedin.com/in/Pranathi Balireddygari) | [GitHub](https://github.com/pranathi-0555)
 
 ---
 
