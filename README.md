@@ -8,8 +8,8 @@ A clean, responsive React application for logging, categorising, and managing pe
 
 ## 🚀 Live Demo
 
-🔗 **[View Live on Vercel →](https://your-project.vercel.app)**  
-📁 **[GitHub Repository →](https://github.com/yourusername/expense-tracker)**
+🔗 **[View Live on Vercel →](https://expense-tracker-xi-five-93.vercel.app/)**  
+📁 **[GitHub Repository →](https://github.com/Pranathi-0555/expense-tracker)**
 
 ---
 
